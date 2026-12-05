@@ -47,7 +47,7 @@ export function MapaBase({ centro, zoom = 15, children, alClic, className = '', 
       <MapContainer center={[centro.lat, centro.lng]} zoom={zoom} zoomSnap={0.25} zoomDelta={0.5} scrollWheelZoom zoomControl>
         <TileLayer
           attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
-          url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
+          url="https://tile.openstreetmap.org/{z}/{x}/{y}.png"
           maxZoom={19}
         />
         {alClic && <ClicEnMapa alClic={alClic} />}

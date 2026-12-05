@@ -1993,3 +1993,6 @@ textarea.entrada {
   border-radius: var(--radio-panel);
   border: 1px solid var(--linea-suave);
 }
+
+.barra-superior .menu-flotante .boton-fantasma { color: var(--tinta); }
+.barra-superior .menu-flotante .boton-fantasma:hover { background: rgba(0,0,0,0.05); }
